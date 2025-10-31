@@ -1,0 +1,525 @@
+:root {
+    --bg-color-1: #0f0c29;
+    --bg-color-2: #090f16;
+    --bg-color-3: #161616;
+
+    --border-color-1: #989898;
+    --border-color-2: #6e6e6e;
+
+    --icon-color-1: #30b4fa;
+
+    --outer-radial-gradient-color: #583123;
+    --inner-radial-gradient-color: #181818;
+}
+
+@font-face {
+    font-family: "WorkSans-Regular";
+    src: url("./assets/fonts/WorkSans-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Roboto-Regular";
+    src: url("./assets//fonts/Roboto-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "OpenSans-Regular";
+    src: url("./assets/fonts/OpenSans-Regular.ttf") format("truetype");
+}
+main {
+    font-family: "WorkSans-Regular";
+    font-family: "OpenSans-Regular";
+    font-family: "Roboto-Regular";
+}
+
+h2.section-title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    padding: 2rem 0;
+    letter-spacing: 1px;
+}
+
+.dotted-loading {
+    padding: 2rem 0;
+}
+
+/* ============================================== */
+/* ================= ShareLayout ================ */
+/* ============================================== */
+
+/* ==== Navbar ==== */
+/* ================ */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    background-color: var(--bg-color-1);
+}
+.nav-center {
+    padding: 1.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 8rem;
+}
+.nav-center h1 {
+    color: white;
+}
+.nav-center ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.nav-center a {
+    text-transform: capitalize;
+    color: var(--secondary-400);
+}
+.nav-center a:hover {
+    text-transform: capitalize;
+    color: var(--secondary-500);
+}
+.nav-center .show-sidebar-btn {
+    color: var(--secondary-400);
+    font-size: 1.5rem;
+    display: none;
+}
+@media screen and (max-width: 567px) {
+    .nav-center {
+        justify-content: space-between;
+    }
+    .nav-center ul {
+        display: none;
+    }
+    .nav-center .show-sidebar-btn {
+        display: block;
+    }
+}
+
+/* ============================================== */
+/* ==================== Home ==================== */
+/* ============================================== */
+
+/* ==== Hero ==== */
+/* ============== */
+.hero {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    width: 100%;
+    height: 100vh;
+    background: url("./assets/images/hero-dark.jpg") 50% 50% / cover;
+}
+.hero h2 {
+    color: white;
+    text-transform: uppercase;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+.hero p {
+    line-height: 1.8;
+    color: white;
+}
+
+/* ==== SearchForm ==== */
+/* ==================== */
+.search-form {
+    padding: 2rem 0;
+    background-color: var(--bg-color-2);
+}
+.form {
+    margin: 0 auto;
+    display: flex;
+    gap: 0;
+    width: 290px;
+}
+.form input {
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+    font-family: "WorkSans-Regular";
+    font-family: "OpenSans-Regular";
+    font-family: "Roboto-Regular";
+}
+.form input:focus {
+    outline: none;
+}
+.form .btn.btn-success {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    background-color: var(--success-500);
+}
+.form .btn.btn-success:hover {
+    background-color: var(--success-600);
+}
+
+/* ==== FeaturedCars ==== */
+/* ====================== */
+.featured-cars {
+    padding-bottom: 4rem;
+    background-color: var(--bg-color-2);
+}
+
+/* ==== FeaturedCarCard ==== */
+/* ========================= */
+.featured-car-card {
+    padding: 1.5rem;
+    background-color: var(--bg-color-3);
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-color-1);
+    position: relative;
+    height: 28rem;
+}
+.featured-car-card img {
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    width: 100%;
+    height: 16rem;
+}
+.featured-car-card h3 {
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.5rem;
+}
+.featured-car-card section {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.featured-car-card section div {
+    text-align: center;
+    color: var(--light-900);
+}
+.featured-car-card section div svg {
+    margin-bottom: 0.25rem;
+    font-size: 1.25rem;
+}
+.featured-car-card section div h4 {
+    text-transform: capitalize;
+}
+.featured-car-card ul {
+    position: absolute;
+    bottom: 1.5rem;
+    width: calc(100% - 3rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.featured-car-card .btn.btn-dark {
+    background-color: var(--bg-color-1);
+    color: white;
+    border: 1px solid var(--border-color-2);
+}
+.featured-car-card .btn.btn-dark:hover {
+    background-color: var(--bg-color-2);
+}
+.featured-car-card span {
+    color: white;
+    font-weight: bold;
+}
+
+/* ==== WhyUs ==== */
+/* =============== */
+.whyUs {
+    background-color: var(--bg-color-2);
+}
+.whyUs-center {
+    padding-bottom: 4rem;
+}
+
+/* ==== WhyUsCard ==== */
+/* =================== */
+.whyUs-card {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--bg-color-3);
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-color-1);
+    height: 16rem;
+}
+.whyUs-card svg {
+    color: var(--icon-color-1);
+    font-size: 4rem;
+}
+.whyUs-card h3 {
+    font-weight: bold;
+    margin: 1rem 0;
+    color: white;
+    text-transform: uppercase;
+}
+.whyUs-card p {
+    color: var(--light-900);
+    line-height: 1.8;
+}
+
+/* ==== FAQ ==== */
+/* ============= */
+.FAQ {
+    padding-bottom: 2rem;
+    background-color: var(--bg-color-2);
+}
+.FAQ-center {
+    padding-bottom: 4rem;
+}
+
+/* ==== Question ==== */
+/* ================== */
+.question {
+    padding: 1rem 0;
+    border-top: 1px solid var(--border-color-1);
+    border-bottom: 1px solid var(--border-color-1);
+}
+.question header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.question header h3 {
+    font-weight: bold;
+    color: white;
+    text-transform: capitalize;
+    line-height: 1.4;
+}
+.question header button {
+    color: var(--light-900);
+    font-size: 1.15rem;
+    transition: all 0.5s;
+}
+.question header button.show-answer {
+    transform: rotate(180deg);
+}
+.question p {
+    color: var(--light-900);
+    line-height: 1.8;
+    transition: all 0.5s;
+    transform: translateY(-100%);
+    opacity: 0;
+}
+.question p.fade-down {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* ==== Footer ==== */
+/* ================ */
+.footer {
+    background: radial-gradient(
+        var(--outer-radial-gradient-color),
+        var(--inner-radial-gradient-color) 80%
+    );
+    background: radial-gradient(
+        circle at 50% 200%,
+        var(--outer-radial-gradient-color),
+        var(--outer-radial-gradient-color),
+        var(--inner-radial-gradient-color),
+        var(--inner-radial-gradient-color)
+    );
+}
+.footer-center h2 {
+    text-align: center;
+    font-size: 3rem;
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+}
+.footer-center .seprate-footer-border {
+    height: 1px;
+    background-color: white;
+    width: 100%;
+}
+.footer-center p {
+    text-align: center;
+    padding: 0.5rem 0;
+    text-transform: capitalize;
+}
+
+/* ============================================== */
+/* ==================== Car ===================== */
+/* ============================================== */
+.car-center {
+    padding: 9rem 0;
+}
+.car-center img {
+    width: 100%;
+    height: auto;
+}
+.car-center section h2 {
+    text-transform: capitalize;
+    font-size: 3rem;
+}
+.car-center section h3 {
+    color: var(--success-500);
+    font-weight: bold;
+    font-size: 2rem;
+    margin: 1.5rem 0;
+}
+.car-center section div {
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.car-center section div span {
+    text-transform: capitalize;
+}
+.car-center section div ul {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.car-center section div ul li {
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    box-shadow: 0 0 8px 2px var(--light-900);
+}
+
+/* ============================================== */
+/* =================== About ==================== */
+/* ============================================== */
+.about-center {
+    padding: 9rem 0;
+}
+.about-center h2.section-title {
+    color: var(--bg-color-1);
+}
+.about-center p {
+    text-align: justify;
+    color: var(--bg-color-1);
+    line-height: 1.8;
+}
+
+/* ============================================== */
+/* =================== Error ==================== */
+/* ============================================== */
+.error-center img {
+    width: 100%;
+    height: auto;
+}
+.error-center div {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+/* ================================================== */
+/* ==================== Contact ===================== */
+/* ================================================== */
+
+/* ==== Help ==== */
+/* ============== */
+.help {
+    background-color: var(--bg-color-2);
+}
+.help-center {
+    padding-top: 9rem;
+    padding-bottom: 4rem;
+}
+
+/* ==== HelpCard ==== */
+/* ================== */
+.help-card {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--bg-color-3);
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-color-1);
+    height: 13rem;
+}
+.help-card svg {
+    color: var(--icon-color-1);
+    font-size: 4rem;
+}
+.help-card h3 {
+    font-weight: bold;
+    margin: 1rem 0;
+    color: white;
+    text-transform: capitalize;
+}
+.help-card p {
+    color: var(--light-900);
+    line-height: 1.8;
+}
+
+/* ==== GetInTouch ==== */
+/* ==================== */
+.getInTouch {
+    background-color: var(--bg-color-2);
+}
+.getInTouch-center {
+    padding-bottom: 4rem;
+}
+.getInTouch .getInTouch-form div {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+}
+.getInTouch .getInTouch-form div input {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0;
+    box-shadow: none;
+    border: 1px solid var(--border-color-1);
+    color: white;
+    width: 100%;
+    background-color: transparent;
+    font-family: "WorkSans-Regular";
+    font-family: "OpenSans-Regular";
+    font-family: "Roboto-Regular";
+}
+.getInTouch .getInTouch-form div input:focus {
+    outline: none;
+}
+.getInTouch .getInTouch-form div textarea {
+    background-color: var(--bg-color-2);
+    color: white;
+    padding: 0.5rem;
+    width: 100%;
+}
+.getInTouch .getInTouch-form .btn.btn-info {
+    display: flex;
+    justify-self: center;
+    color: var(--dark-900);
+    font-weight: bold;
+    background-color: var(--info-500);
+}
+.getInTouch .getInTouch-form .btn.btn-info:hover {
+    background-color: var(--info-600);
+}
+
+/* ============================================== */
+/* =================== Sidebar ================== */
+/* ============================================== */
+.sidebar {
+    width: 280px;
+    z-index: 20;
+    text-align: right;
+    padding: 1.5rem;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--bg-color-3);
+    transition: all 0.5s;
+    transform: translateX(100%);
+}
+.sidebar.show-sidebar {
+    transform: translateX(0);
+}
+.sidebar header {
+    margin-bottom: 1.5rem;
+}
+.sidebar header h1 {
+    color: white;
+}
+.sidebar header button.close-sidebar-btn {
+    font-size: 2rem;
+    color: white;
+}
+.sidebar ul li {
+    margin-bottom: 1rem;
+}
+.sidebar ul li a {
+    text-transform: capitalize;
+    color: var(--light-900);
+}
