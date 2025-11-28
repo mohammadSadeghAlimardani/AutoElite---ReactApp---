@@ -8,7 +8,7 @@ import FAQ from "../components/FAQ";
 import WhyUs from "../components/WhyUs";
 import Footer from "../components/Footer";
 
-const searchCarsURL = "https://6902ead4d0f10a340b21d927.mockapi.io/cars?name=";
+const searchCarsURL = "https://6927530726e7e41498fddf69.mockapi.io/cars?name=";
 
 const Home = () => {
     const [searchTerm, setSearchTerm] = useState("tesla");
