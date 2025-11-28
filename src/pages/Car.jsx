@@ -3,7 +3,7 @@ import axios from "axios";
 import { useLoaderData } from "react-router-dom";
 import Loading from "../components/Loading";
 
-const singleCarURL = "https://6902ead4d0f10a340b21d927.mockapi.io/cars?id=";
+const singleCarURL = "https://6927530726e7e41498fddf69.mockapi.io/cars?id=";
 
 export const loader = async ({ params }) => {
     const { id } = params;
